@@ -1,0 +1,13 @@
+name: research-gap
+version: 1.6.7
+description: "基于相关学术文献分析研究进展、局限与争议，识别有依据的潜在研究空白和创新切入点。"
+entry: SKILL.md
+tags:
+- diffmind
+- research-gap
+- research-ideation
+- literature-review
+metadata:
+  version: 1.6.7
+  display_name: "研究空白识别"
+  product_copy: assets/product-copy.json

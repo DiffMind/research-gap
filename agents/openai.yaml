@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究空白识别"
+  short_description: "基于相关学术文献分析研究进展、局限与争议，识别有依据的潜在研究空白和创新切入点。"
+  default_prompt: "打开 $research-gap。"
